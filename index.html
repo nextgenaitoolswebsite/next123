@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nest Gen AI Tools - Premium AI Text, Image, Voice, Background Remover, SEO & AI Blog">
+<title>Nest Gen AI Tools - Premium AI Tools</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1 class="gradient-text">Nest Gen AI Tools</h1>
+<p>Premium AI Tools for Text, Image, Voice & SEO</p>
+</header>
+
+<nav class="sticky-nav">
+<ul>
+<li><a href="#text-generator">Text Generator</a></li>
+<li><a href="#image-generator">Image Generator</a></li>
+<li><a href="#text-to-speech">Text-to-Speech</a></li>
+<li><a href="#background-remover">Background Remover</a></li>
+<li><a href="#seo-tools">SEO Tools</a></li>
+<li><a href="#blog">AI Blog</a></li>
+</ul>
+</nav>
+
+<section id="text-generator" class="fade-in">
+<h2>AI Text Generator</h2>
+<div class="card glass">
+<textarea id="prompt-text" rows="5" placeholder="Type your prompt here..."></textarea>
+<button class="btn" onclick="generateText()">Generate Text</button>
+<div class="result-box" id="text-result">Generated text will appear here.</div>
+</div>
+</section>
+
+<section id="image-generator" class="fade-in">
+<h2>AI Image Generator</h2>
+<div class="card glass">
+<input type="text" id="image-prompt" placeholder="Describe image you want...">
+<button class="btn" onclick="generateImage()">Generate Image</button>
+<div class="result-box" id="image-result">Generated image will appear here.</div>
+</div>
+</section>
+
+<section id="text-to-speech" class="fade-in">
+<h2>Text-to-Speech</h2>
+<div class="card glass">
+<textarea id="tts-text" rows="4" placeholder="Type text to convert to voice..."></textarea>
+<button class="btn" onclick="textToSpeech()">Convert to Speech</button>
+<div class="result-box" id="tts-result">Audio will play here.</div>
+</div>
+</section>
+
+<section id="background-remover" class="fade-in">
+<h2>Background Remover</h2>
+<div class="card glass">
+<input type="file" id="bg-image">
+<button class="btn" onclick="removeBackground()">Remove Background</button>
+<div class="result-box" id="bg-result">Processed image will appear here.</div>
+</div>
+</section>
+
+<section id="seo-tools" class="fade-in">
+<h2>Free SEO Tools</h2>
+<div class="tools">
+<div class="card glass"><h3>Keyword Analyzer</h3><p>Analyze keywords & boost traffic.</p><a class="btn" href="#">Use Tool</a></div>
+<div class="card glass"><h3>Site Audit</h3><p>Check site health & performance.</p><a class="btn" href="#">Use Tool</a></div>
+<div class="card glass"><h3>Backlink Checker</h3><p>Analyze backlinks for SEO.</p><a class="btn" href="#">Use Tool</a></div>
+</div>
+</section>
+
+<section id="blog" class="fade-in">
+<h2>Daily AI Blog</h2>
+<div class="blog">
+<div class="card glass"><h3>AI in Content Creation</h3><p>Discover how AI transforms writing, images, and voice.</p><a class="btn" href="#">Read More</a></div>
+<div class="card glass"><h3>Top AI Image Generators</h3><p>Best tools for generating images from text prompts.</p><a class="btn" href="#">Read More</a></div>
+<div class="card glass"><h3>Text-to-Speech Tools</h3><p>Convert text to natural-sounding voice easily.</p><a class="btn" href="#">Read More</a></div>
+</div>
+</section>
+
+<footer>
+<p>Connect with us:</p>
+<a href="https://www.facebook.com/NigomaChandra" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+<a href="https://www.instagram.com/nigomc123/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+<a href="https://www.youtube.com/@PowerPlaySports-i9f" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+<p>&copy; 2025 Nest Gen AI Tools. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
